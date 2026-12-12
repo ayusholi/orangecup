@@ -2,5 +2,5 @@
 
 ## [Unreleased]
 
-- update changelog with recent changes
-- Updated: 2026-12-07T14:00:01.000Z
+- split large module into smaller ones
+- Updated: 2026-12-12T14:00:01.064Z
