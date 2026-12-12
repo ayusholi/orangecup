@@ -1,7 +1,7 @@
 # Notes
 
-Last updated: 2026-12-07T14:00:01.000Z
+Last updated: 2026-12-12T14:00:01.064Z
 
 ## Progress
 
-- improve test coverage for edge cases
+- implement pagination for list endpoints
